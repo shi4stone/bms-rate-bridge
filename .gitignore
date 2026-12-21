@@ -1,0 +1,17 @@
+# Local builds and per-user settings
+*.exe
+*.pdb
+*.ini
+*.local
+bin/
+obj/
+.vs/
+
+# Flight recordings, diagnostic output and distribution files
+*.acmi
+*.csv
+*.log
+*.db
+*.zip
+*.srs
+BmsBridgeTest_*/
